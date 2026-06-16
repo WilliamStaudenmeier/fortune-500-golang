@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: fortune-500-golang
+    env: docker
+    plan: free
+    autoDeploy: true
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: FINNHUB_BASE_URL
+        value: https://finnhub.io/api/v1
+      - key: FINNHUB_API_KEY
+        sync: false
+      - key: FINNHUB_WEBHOOK_SECRET
+        sync: false
+      - key: FORTUNE_DATA_PATH
+        value: ./fortune500.json

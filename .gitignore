@@ -1,0 +1,13 @@
+# Go build output
+/bin/
+/dist/
+
+# Environment files
+.env
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
+.vercel
